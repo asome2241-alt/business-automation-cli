@@ -1,14 +1,26 @@
 # Business Automation CLI
 
-A local Python CLI prototype that turns fake/demo order data into cleaned CSV, JSON summaries, SQLite storage, spreadsheet/report artifacts, and a draft follow-up email file. Built as portfolio proof for Python automation, CSV/report workflows, and small business operations support.
+A local Python CLI prototype that turns fake/demo order data into cleaned CSV files, JSON summaries, SQLite runtime storage, spreadsheet/report artifacts, and a reviewable follow-up email draft.
+
+Built as portfolio proof for Python automation, CSV/report workflows, and small business operations support.
 
 ## What Problem It Solves
 
-Small businesses often keep order, payment, or follow-up data in messy spreadsheets. This prototype shows a simple local workflow that reads demo order data once and creates several useful business outputs: clean files, summary metrics, spreadsheet/report files, and a local follow-up email draft.
+Small businesses often keep order, payment, or follow-up data in messy spreadsheets. This prototype shows a simple local workflow that reads structured demo order data once and creates several useful business outputs:
+
+- cleaned CSV files
+- summary metrics
+- spreadsheet reports
+- PDF/DOCX report artifacts
+- local follow-up draft files
+
+The goal is to demonstrate how repetitive spreadsheet and reporting work can be turned into a repeatable local automation workflow.
 
 ## Demo Data Disclaimer
 
-All included data is fake/demo data. The sample company names and `.test` email addresses are not real client, employer, patient, or customer records. Do not use private business data in this repo.
+All included data is fake/demo data.
+
+The sample company names and `.test` email addresses are not real client, employer, patient, or customer records. Do not use private business data in this repo.
 
 ## Features
 
@@ -19,7 +31,8 @@ All included data is fake/demo data. The sample company names and `.test` email 
 - Generates an XLSX spreadsheet report using the Python standard library.
 - Generates DOCX and PDF demo report artifacts.
 - Parses a local demo HTML product file into JSON.
-- Creates a local `.eml` draft file for follow-up review. It does not send email.
+- Creates a local `.eml` draft file for follow-up review.
+- Runs locally without external accounts, APIs, or package installation.
 
 ## Architecture And Data Flow
 
@@ -56,9 +69,9 @@ business-automation-cli/
 
 ## Setup
 
-Python 3 is required. The project uses only the Python standard library.
+Python 3 is required.
 
-No package installation is required.
+The project uses only the Python standard library. No package installation is required.
 
 ## Run From Repo Root
 
@@ -85,7 +98,9 @@ Running the app creates runtime files in `outputs/`:
 - `scraped_products.json`
 - `payment_followup.eml`
 
-The SQLite file is generated locally and ignored by git. The `.eml` file is only a local draft file; this project does not send emails or run email campaigns.
+The SQLite file is generated locally and ignored by git.
+
+The `.eml` file is only a local draft file for review. This project does not send emails or run email campaigns.
 
 ## Samples
 
@@ -96,7 +111,7 @@ The `samples/` folder contains selected demo artifacts generated from fake/demo 
 - `client_report.pdf`
 - `orders_report.xlsx`
 
-These samples are included as portfolio proof of file cleanup and report generation. They should not be treated as real client work.
+These samples are included as portfolio proof of file cleanup, report generation, and repeatable output creation from structured demo data.
 
 ## Smoke Test
 
@@ -112,7 +127,13 @@ Or:
 python3 scripts/smoke_test.py
 ```
 
-The smoke test checks that the app runs from the repo root, output files are generated locally, expected JSON keys exist, demo CSV exists, and no external source project path is required.
+The smoke test checks that:
+
+- the app runs from the repo root
+- output files are generated locally
+- expected JSON keys exist
+- demo CSV exists
+- no external source project path is required
 
 ## Public-Safety Notes
 
@@ -124,17 +145,44 @@ The smoke test checks that the app runs from the repo root, output files are gen
 - Generated SQLite files are ignored by git.
 - Do not add real client, employer, patient, or private business files.
 
-## What This Project Does Not Claim
+## Portfolio Value
 
-This project does not claim:
+This project demonstrates a complete local reporting workflow from raw demo order data to cleaned files, summary metrics, spreadsheet reports, PDF/DOCX artifacts, and a reviewable follow-up draft.
 
-- paid client work
-- production deployment
-- accounting or tax compliance
-- guaranteed business results
-- email campaign delivery
-- real private client data handling
-- senior developer status
+It is useful as proof of:
+
+- Python automation with standard-library tooling.
+- CSV cleanup and structured data processing.
+- Small business reporting workflows.
+- Reproducible file generation from demo data.
+- Clear separation between input data, runtime outputs, and public sample artifacts.
+
+## Potential Business Value
+
+For a small business workflow, this type of automation can help reduce repetitive spreadsheet cleanup, make basic reporting easier to review, and create repeatable outputs from a single structured input file.
+
+Examples of practical use cases this type of workflow can support after proper adaptation:
+
+- order summary reports
+- payment status summaries
+- basic sales/order exports
+- follow-up review lists
+- internal reporting drafts
+- repeatable file cleanup workflows
+
+## Project Scope And Responsible Use
+
+This repository is a portfolio prototype built with fake/demo data. It is designed to show the structure of a practical local automation workflow, not to replace a production business system.
+
+For real business use, the workflow should be reviewed, tested with non-sensitive sample data, and adapted to the client's exact data structure, reporting needs, and privacy requirements.
+
+This project is not positioned as:
+
+- accounting or tax software
+- a production email campaign system
+- a live business intelligence platform
+- a guarantee of business results
+- a system for handling sensitive client, employer, patient, or private business data without proper review
 
 ## Future Improvements
 
