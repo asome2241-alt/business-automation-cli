@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-07-05",
+  "orders_count": 5,
+  "paid_total": 3449.99,
+  "pending_total": 1306.25,
+  "by_country": {
+    "SA": 1345.75,
+    "AE": 430.5,
+    "KW": 2199.99,
+    "QA": 780.0
+  }
+}

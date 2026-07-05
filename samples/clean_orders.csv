@@ -1,0 +1,6 @@
+order_id,customer,email,total,status,country
+1001,Acme Co,billing@acme.test,1250.0,paid,SA
+1002,Nour Studio,accounts@nour.test,430.5,pending,AE
+1003,Atlas Market,finance@atlas.test,2199.99,paid,KW
+1004,Green Clinic,admin@green.test,780.0,overdue,QA
+1005,Byte Desk,ops@byte.test,95.75,pending,SA

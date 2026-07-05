@@ -1,0 +1,33 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local/editor files
+.DS_Store
+*.log
+.env
+.env.*
+
+# Generated runtime outputs
+outputs/*
+!outputs/.gitkeep
+
+# Generated database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Secrets and private data
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+cookies.txt
+session.json
